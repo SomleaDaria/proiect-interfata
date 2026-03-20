@@ -1,0 +1,11 @@
+clear all;
+close all;
+
+R=100;
+C=20;
+T=10;
+A=15;
+semnal=1;
+
+%afisarea ferestrei si a informatiilor despre circuit
+proiectt(R,C,A,T,semnal);
